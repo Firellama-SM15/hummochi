@@ -1,0 +1,15 @@
+# separate clone with its own history
+/outertune-android/
+*.apk
+# build output
+build/
+.gradle/
+.kotlin/
+# secrets and machine settings
+local.properties
+*cookies*.txt
+*.keystore
+.env*
+.DS_Store
+*.log
+app-backups/

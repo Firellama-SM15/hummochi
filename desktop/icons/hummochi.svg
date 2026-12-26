@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF8FA3"/>
+      <stop offset="1" stop-color="#ED5564"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.75" stop-color="#FFF4F6"/>
+      <stop offset="1" stop-color="#FFD9E0"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="190" fill="url(#bg)"/>
+  <!-- shadow under the mochi -->
+  <ellipse cx="512" cy="792" rx="260" ry="40" fill="#B5233A" opacity="0.28" filter="url(#soft)"/>
+  <!-- mochi body -->
+  <path d="M236 650 C236 440 372 340 512 340 C652 340 788 440 788 650 C788 742 694 782 512 782 C330 782 236 742 236 650 Z" fill="url(#body)"/>
+  <!-- little shine -->
+  <path d="M330 470 C352 428 398 400 440 394" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" fill="none" opacity="0.9"/>
+  <!-- face: happy closed eyes, humming mouth, blush -->
+  <path d="M372 612 Q410 566 448 612" stroke="#5A2A35" stroke-width="24" stroke-linecap="round" fill="none"/>
+  <path d="M576 612 Q614 566 652 612" stroke="#5A2A35" stroke-width="24" stroke-linecap="round" fill="none"/>
+  <ellipse cx="512" cy="668" rx="24" ry="29" fill="#5A2A35"/>
+  <ellipse cx="512" cy="680" rx="13" ry="12" fill="#E9798D"/>
+  <ellipse cx="340" cy="660" rx="42" ry="26" fill="#FF8FA3" opacity="0.55"/>
+  <ellipse cx="684" cy="660" rx="42" ry="26" fill="#FF8FA3" opacity="0.55"/>
+  <!-- humming notes -->
+  <g fill="#FFFFFF">
+    <ellipse cx="690" cy="322" rx="34" ry="25" transform="rotate(-20 690 322)"/>
+    <ellipse cx="788" cy="296" rx="34" ry="25" transform="rotate(-20 788 296)"/>
+    <rect x="712" y="204" width="20" height="118"/>
+    <rect x="810" y="178" width="20" height="118"/>
+    <polygon points="712,190 830,160 830,208 712,238"/>
+  </g>
+</svg>
